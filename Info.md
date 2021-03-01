@@ -9,6 +9,6 @@ Welcome to the commands wiki!
 
 [Fun](https://github.com/JeremiahPMBot/commands/wiki/fun)
 
-Testing
+[Testing](https://github.com/JeremiahPMBot/commands/wiki/Util)
 
 **--------------**
