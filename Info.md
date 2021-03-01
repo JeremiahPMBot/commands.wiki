@@ -12,3 +12,4 @@ Welcome to the commands wiki!
 [Testing](https://github.com/JeremiahPMBot/commands/wiki/Util)
 
 **--------------**
+[Home](https://github.com/JeremiahPMBot/commands/wiki/Home)
