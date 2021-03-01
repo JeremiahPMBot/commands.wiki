@@ -1,0 +1,8 @@
+Prefix**[-]**
+
+
+**Util:**
+
+[ban]
+
+[kick]
