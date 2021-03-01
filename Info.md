@@ -4,8 +4,7 @@ Welcome to the commands wiki!
 
 **--------------**
 
-Logging
-
+[Logging](https://github.com/JeremiahPMBot/commands/wiki/Logging)
 Fun
 
 Testing
